@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="refresh" content="0; url=https://lgpd-ebook-final.vercel.app">
+  <title>Redirecionando para o E-book LGPD</title>
+</head>
+<body>
+  <p>Redirecionando para o E-book LGPD...</p>
+</body>
+</html>
